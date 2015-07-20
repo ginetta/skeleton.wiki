@@ -38,7 +38,7 @@ That's it, you should have the boilerplate in your project.
 Find and replace "project-name" by your real project name in the whole project (CMD + SHIFT + F on Sublime Text). You can now check in all those files in your repo and push them to your git:
 
     git commit -a
-    git push origin/master
+    git push -u origin master
 
 
 ### Using the skeleton
