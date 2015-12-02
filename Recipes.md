@@ -1,1 +1,8 @@
-Recipes...
+Problem: I'm requiring a file that doesn't use any module loader.
+Example: [fixed-sticky](https://github.com/filamentgroup/fixed-sticky/blob/master/fixedsticky.js)
+
+Solution: Use imports-loader.
+1. `npm install --save-dev imports-loader`
+2. On your scripts.js webpack configuration add the following line to the loaders array:
+`{ test: /\.js$/, loader: 'imports' }``
+3. Whenever you require('fixed-sticky') just replace it by `require('imports?jQuery=jquery!fixed-sticky')`.
