@@ -1,7 +1,8 @@
 ### Problem: I'm requiring a file that doesn't use any module loader.
 Example: [fixed-sticky](https://github.com/filamentgroup/fixed-sticky/blob/master/fixedsticky.js)
 
-Solution: Use imports-loader.
+### Solution:
+Use imports-loader.
 
 1. `npm install --save-dev imports-loader`
 
@@ -11,24 +12,37 @@ Solution: Use imports-loader.
 3. Whenever you require('fixed-sticky') just replace it by `require('imports?jQuery=jquery!fixed-sticky')`.
 
 
+***
+
+
 ### Problem: Use jQuery from CDN
-Solution: add jquery in globals by changing your jade template file:
+### Solution: 
 
-```jade
-script(src="https://ajax.googleapis.com/ajax/libs/jquery/{{JQUERY_VERSION}}/jquery.min.js")
-script.
-  window.jQuery || document.write('<script src="js/vendor/jquery-{{JQUERY_VERSION}}.min.js"><\/script>')
-```
+1. add jquery in globals by changing your jade layout file:
+  ```jade
+  script(src="https://ajax.googleapis.com/ajax/libs/jquery/{{JQUERY_VERSION}}/jquery.min.js")
+  script.
+    window.jQuery || document.write('<script src="js/vendor.jquery-{{JQUERY_VERSION}}.min.js"><\/script>')
+  ```
+  Note: replace `{{JQUERY_VERSION}}` to whatever version you're using.
 
-Note: replace `{{JQUERY_VERSION}}` to whatever version you're using.
+2. Tell webpack to take jquery from the global scope:
+  Add this to your webpack config:
+  ```
+    externals: {
+        "jquery": "jQuery"
+    }
+  ```
 
-Drawback: (you can't `require('jquery')` anymore.
+3. Configure webpack or gulp to create the local version of jquery:
+  'build/js/vendor.jquery-{{JQUERY_VERSION}}.min.js'
 
-TODO: there's more things missing inside scripts.js.
+
+***
 
 
 ### Problem: using bower packages within webpack
 
-Solution: TBD
+### Solution: TBD
 Links:
 - https://gofore.com/ohjelmistokehitys/stop-using-bower/
