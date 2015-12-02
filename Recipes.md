@@ -20,4 +20,6 @@ script.
   window.jQuery || document.write('<script src="js/vendor/jquery-{{JQUERY_VERSION}}.min.js"><\/script>')
 ```
 
+Note: replace `{{JQUERY_VERSION}}` to whatever version you're using.
+
 Drawback: (you can't `require('jquery')` anymore.
