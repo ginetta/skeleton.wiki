@@ -16,8 +16,8 @@ Solution: add jquery in globals by changing your jade template file:
 
 ```jade
 script(src="https://ajax.googleapis.com/ajax/libs/jquery/{{JQUERY_VERSION}}/jquery.min.js")
-    script.
-      window.jQuery || document.write('<script src="js/vendor/jquery-{{JQUERY_VERSION}}.min.js"><\/script>')
+script.
+  window.jQuery || document.write('<script src="js/vendor/jquery-{{JQUERY_VERSION}}.min.js"><\/script>')
 ```
 
 Drawback: (you can't `require('jquery')` anymore.
