@@ -12,5 +12,12 @@ Solution: Use imports-loader.
 
 
 ### Problem: Use jQuery from CDN
-Solution: add jquery in globals by changing your template to: ...
+Solution: add jquery in globals by changing your jade template file:
+
+```jade
+script(src="https://ajax.googleapis.com/ajax/libs/jquery/{{JQUERY_VERSION}}/jquery.min.js")
+    script.
+      window.jQuery || document.write('<script src="js/vendor/jquery-{{JQUERY_VERSION}}.min.js"><\/script>')
+```
+
 Drawback: (you can't `require('jquery')` anymore.
