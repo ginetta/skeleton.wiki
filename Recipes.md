@@ -24,6 +24,8 @@ Note: replace `{{JQUERY_VERSION}}` to whatever version you're using.
 
 Drawback: (you can't `require('jquery')` anymore.
 
+TODO: there's more things missing inside scripts.js.
+
 
 ### Problem: using bower packages within webpack
 TBD
