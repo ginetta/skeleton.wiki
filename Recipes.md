@@ -28,4 +28,7 @@ TODO: there's more things missing inside scripts.js.
 
 
 ### Problem: using bower packages within webpack
-TBD
+
+Solution: TBD
+Links:
+- https://gofore.com/ohjelmistokehitys/stop-using-bower/
