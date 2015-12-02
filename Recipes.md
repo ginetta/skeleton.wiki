@@ -1,4 +1,4 @@
-Problem: I'm requiring a file that doesn't use any module loader.
+### Problem: I'm requiring a file that doesn't use any module loader.
 Example: [fixed-sticky](https://github.com/filamentgroup/fixed-sticky/blob/master/fixedsticky.js)
 
 Solution: Use imports-loader.
@@ -9,3 +9,8 @@ Solution: Use imports-loader.
 `{ test: /\.js$/, loader: 'imports' }``
 
 3. Whenever you require('fixed-sticky') just replace it by `require('imports?jQuery=jquery!fixed-sticky')`.
+
+
+### Problem: Use jQuery from CDN
+Solution: add jquery in globals by changing your template to: ...
+Drawback: (you can't `require('jquery')` anymore.
