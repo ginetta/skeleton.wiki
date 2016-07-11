@@ -46,3 +46,25 @@ Use imports-loader.
 ### Solution: TBD
 Links:
 - https://gofore.com/ohjelmistokehitys/stop-using-bower/
+
+
+***
+
+### Problem: What tool can I use to help keep track of the accessibility of the html pages we build?
+### Solution:
+[gulp-a11y](https://github.com/mpezzi/gulp-a11y) helps get an accessibility audit of pages
+[gulp-accessibility](https://github.com/yargalot/gulp-accessibility) helps display the results nicely.
+
+Install those two and have a gulp task run them both:
+```
+gulp.src(srcFiles)
+    .pipe($.a11y())
+    .pipe($.a11y.reporter())
+    .pipe($.accessibility());
+```
+
+### Drawback:
+We [had this in the skeleton](https://github.com/ginetta/skeleton/commit/da386eca9b5d2844c62f7451ecfae6b07b5a7b50) but it was much too heavy as it requires phantomJS
+
+
+***
