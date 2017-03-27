@@ -139,3 +139,6 @@ It brings some key features (e.g. mixins and blocks) that promotes code reuse an
 Finally you can store data (even languages specific data) in a YML file. This file is located under content/texts/<language>/*.yml. The data stored in this file will be available in all jade files under the data variable: ``` data.filename.keyinyml  ```
 
 If you have more that one languages, it will generate each language in a seperate folder.
+
+## Gitignore
+Some editors or specific setups will generate extra files in the project directory. If they are not produced by skeleton, consider adding them to your [global gitignore](https://help.github.com/articles/ignoring-files/#create-a-global-gitignore)
