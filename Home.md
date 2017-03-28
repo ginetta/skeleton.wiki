@@ -35,7 +35,11 @@ Fetch the data from skeleton:
     git pull skeleton/master
 
 That's it, you should have the boilerplate in your project.  
-Find and replace "project-name" by your real project name in the whole project (CMD + SHIFT + F on Sublime Text). You can now check in all those files in your repo and push them to your git:
+Find and replace "project-name" by your real project name in the whole project (CMD + SHIFT + F on Sublime Text). 
+
+You can also add more information about the project's team on `src/meta/humans.txt`. If you don't plan to use it, you can delete this file.
+
+You can now check in all those files in your repo and push them to your git:
 
     git commit -a
     git push -u origin master
