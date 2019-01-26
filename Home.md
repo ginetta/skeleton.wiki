@@ -69,7 +69,7 @@ It will generate all the files, start a server and open your browser with the pr
 
 ## <a id="toolset">JS / SCSS / Gulp toolset</a>
 
-All frontend dependancies are managed through bower and are optional.
+All frontend dependencies are managed through bower and are optional.
 
 - [sensible](https://github.com/meodai/sensible) Handles responsiveness and provides a very simple grid
 
